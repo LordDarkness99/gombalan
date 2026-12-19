@@ -3,30 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pertanyaan Spesial 💖</title>
+    <title>Maafin Aku Ya</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <div class="minecraft-card">
-            <div class="minecraft-icon">
-                <span class="icon-creeper">🌿</span>
-                <span class="icon-diamond">💎</span>
-                <span class="icon-pickaxe">⛏️</span>
-                <span class="icon-apple">🍎</span>
+    <header class="topbar">
+        <p>pesan darurat untuk pacarku</p>
+    </header>
+
+    <main class="container">
+        <section class="apology-card" aria-labelledby="questionText">
+            <div class="stamp" aria-hidden="true">M</div>
+
+            <p class="eyebrow">catatan kecil yang agak memaksa</p>
+            <h1 id="questionText">Maafin aku ya.</h1>
+            <p class="lead">Aku janji bikin kamu tersenyum lagi. Sekali aja, jangan pura-pura kuat.</p>
+
+            <div class="button-group" id="buttonGroup" aria-label="Pilihan jawaban">
+                <button class="btn btn-yes" id="yesBtn" type="button">Iya, aku maafin</button>
+                <button class="btn btn-no" id="noBtn" type="button">Belum mau</button>
             </div>
-            
-            <h1 id="questionText">Apakah kamu suka aku?</h1>
-            
-            <div class="button-group" id="buttonGroup">
-                <button class="btn btn-yes" id="yesBtn">Iya 💖</button>
-                <button class="btn btn-no" id="noBtn">Tidak 😢</button>
-            </div>
-            
-            <p id="warningMessage" class="warning"></p>
-        </div>
-    </div>
+
+            <p id="warningMessage" class="warning" role="status" aria-live="polite">
+                Pilih yang terbaik buat hatimu ya.
+            </p>
+        </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
